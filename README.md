@@ -56,6 +56,10 @@ git -C ~/.claude/skills/conselho pull
 A skill melhora com o uso. O que ela aprendeu fica no fim do [SKILL.md](SKILL.md), em
 "Aprendizados".
 
+Com o [claude-mem](https://github.com/thedotmack/claude-mem) instalado (opcional), ela também guarda
+cada decisão e como terminou, para comparar o que os agentes previram com o que aconteceu. Essas
+notas ficam no seu claude-mem, não neste repositório.
+
 ## Créditos
 
 A ideia vem do [llm-council](https://github.com/karpathy/llm-council), de Andrej Karpathy, que usa
