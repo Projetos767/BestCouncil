@@ -11,7 +11,7 @@ outros sem saber quem escreveu o quê, e o Claude junta tudo em uma recomendaç�
 | **Usuário**  | Fala por quem vai usar, comprar ou sentir o efeito                 |
 | **Executor** | Diz o que dá para fazer, quanto custa e o que quebra               |
 | **Riscos**   | Cuida de lei, privacidade, contratos, custo e do que não tem volta |
-| **Crítico**  | Parte de "passou um ano e deu errado" e mostra os piores casos     |
+| **Crítico**  | Parte de "já deu errado, por quê?" e mostra os piores casos        |
 
 ## Instalar
 
@@ -27,7 +27,7 @@ Mac ou Linux:
 git clone https://github.com/Projetos767/BestCouncil.git ~/.claude/skills/conselho
 ```
 
-Depois, abra uma conversa nova. Para usar em um projeto só, copie o `SKILL.md` para
+Depois, abra uma conversa nova. Para usar em um projeto só, copie `SKILL.md`, `guias/` e `tipos/` para
 `.claude/skills/conselho/` dentro dele.
 
 ## Usar
@@ -36,8 +36,46 @@ Depois, abra uma conversa nova. Para usar em um projeto só, copie o `SKILL.md` 
 /conselho vale a pena cobrar assinatura agora ou esperar ter mais usuários?
 ```
 
+| Você digita                              | Para quê                                                       |
+| ---------------------------------------- | -------------------------------------------------------------- |
+| `/conselho <decisão>`                    | Conselho completo: opinam, se avaliam e viram uma recomendação |
+| `/conselho rápido: <decisão>`            | Quatro opiniões, sem a avaliação. Gasta menos                  |
+| `/conselho revisar: <decisão>`           | Ver se uma decisão antiga ainda faz sentido                    |
+| `/conselho resultado: <o que aconteceu>` | Contar como terminou, para a skill aprender                    |
+
 A resposta traz a recomendação e o quanto confiar nela, os motivos, os piores casos, onde os agentes
 discordaram, o que ainda é palpite, quando rever e um próximo passo.
+
+Veja um [exemplo completo](exemplos/completo.md), um [rápido](exemplos/rapido.md) e
+[quando o conselho não roda](exemplos/sem-conselho.md).
+
+## Como funciona
+
+```mermaid
+flowchart TD
+  P[Seu pedido] --> Q{Precisa de conselho?}
+  Q -- não --> D[Resposta direta]
+  Q -- sim --> R[Resumo neutro, igual para todos]
+  R --> U[Usuário] & E[Executor] & S[Riscos] & C[Crítico]
+  U & E & S & C --> F[Suposições conferidas com você]
+  F -- completo --> A[Avaliação às cegas, em ordem sorteada]
+  F -- rápido --> J[Recomendação]
+  A --> J
+  J --> M[(Memória, se houver)]
+  M -. resultado .-> L[A skill melhora]
+```
+
+O [SKILL.md](SKILL.md) tem o essencial e é curto de propósito, porque é lido inteiro a cada uso. O
+resto só é aberto quando precisa:
+
+- **Guias:** [preparar](guias/1-preparar.md), [opinar](guias/2-opinar.md),
+  [avaliar](guias/3-avaliar.md), [juntar](guias/4-juntar.md) e [memória](guias/5-memoria.md).
+- **Tipos de decisão:** [preço](tipos/preco.md), [lançamento](tipos/lancamento.md),
+  [prioridade](tipos/prioridade.md), [contratação](tipos/contratacao.md),
+  [mudança de rumo](tipos/mudanca-de-rumo.md), [tecnologia](tipos/tecnologia.md),
+  [parceria](tipos/parceria.md) e [carreira](tipos/carreira.md).
+- **Pesquisa:** [as dores de quem usa](pesquisa/dores.md), [os estudos](pesquisa/estudos.md) e
+  [o motivo de cada escolha](pesquisa/escolhas.md).
 
 ## Bom saber
 
@@ -45,6 +83,8 @@ discordaram, o que ainda é palpite, quando rever e um próximo passo.
 - **Só opina.** Os agentes não mudam arquivos, não publicam e não compram nada.
 - **Gasta mais do limite** que uma pergunta normal: são quatro agentes, com duas rodadas cada.
 - **Os quatro são o mesmo Claude.** Se todos concordarem, isso não prova que a decisão está certa.
+- **Não promete acertar mais.** Os estudos sobre conselhos de IA se dividem. O ganho mais provável é
+  enxergar mais lados e mais riscos antes de decidir.
 - **Não substitui** médico, advogado, contador ou consultor de investimentos.
 
 ## Atualizar
@@ -54,11 +94,13 @@ git -C ~/.claude/skills/conselho pull
 ```
 
 A skill melhora com o uso. O que ela aprendeu fica no fim do [SKILL.md](SKILL.md), em
-"Aprendizados".
+"Aprendizados", e o histórico em [MUDANCAS.md](MUDANCAS.md).
 
 Com o [claude-mem](https://github.com/thedotmack/claude-mem) instalado (opcional), ela também guarda
 cada decisão e como terminou, para comparar o que os agentes previram com o que aconteceu. Essas
 notas ficam no seu claude-mem, não neste repositório.
+
+Quer contar uma dor ou sugerir algo? Veja [como contribuir](CONTRIBUIR.md).
 
 ## Créditos
 

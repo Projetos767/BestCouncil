@@ -1,0 +1,33 @@
+# Mudanças
+
+## 2.0 — 2026-12-31
+
+Pesquisa pedida pelo dono sobre as dores de quem usa conselhos de IA. As fontes estão em
+[pesquisa](pesquisa/dores.md), e o motivo de cada escolha em [escolhas](pesquisa/escolhas.md).
+
+**Novo na skill**
+
+- Modos `rápido:`, `revisar:` e `resultado:`.
+- A pergunta fica neutra antes de ir aos agentes, e a preferência do dono só volta no fim.
+- Cada agente declara o que precisou supor e o que só ele viu.
+- Na avaliação, só se muda de opinião por um fato novo. Quem discorda sozinho é protegido.
+- A resposta final parte das opiniões originais, precisa escolher e corta motivo genérico.
+- O Crítico trata o fracasso como certo e só escreve o que acha possível.
+- Menos de três respostas: aviso e confiança baixa.
+
+**Novo no projeto**
+
+- Cinco guias, oito tipos de decisão, três exemplos fictícios e a base de pesquisa.
+- Sorteio das respostas, verificador do projeto e testes.
+
+## 1.2 — 2026-12-31
+
+- Normas pedem a versão em vigor, e as respostas avaliadas levam os links.
+
+## 1.1 — 2026-12-31
+
+- O claude-mem guarda decisões, resultados e lições.
+
+## 1.0 — 2026-12-31
+
+- Primeira versão: quatro agentes opinam, se avaliam e viram uma recomendação.
