@@ -5,14 +5,9 @@ de IA podem trocar uma resposta certa por uma errada só para concordar com o gr
 
 ## Preparar as respostas
 
-1. **Sorteie.** Na pasta da skill:
-
-   ```bash
-   node ferramentas/sortear.mjs
-   ```
-
-   Ele diz, para cada olhar, quem é a Resposta A, B e C. Se um agente faltou, passe os que restaram:
-   `node ferramentas/sortear.mjs usuario executor critico`. Guarde a lista e não a mostre a eles.
+1. **Sorteie.** O comando está em "Avaliar", no [SKILL.md](../SKILL.md). Ele diz, para cada olhar,
+   quem é a Resposta A, B e C. Se um agente faltou, escreva os que restaram no fim do comando, como em
+   `usuario executor critico`. Guarde a lista e não a mostre a eles.
 
 2. **Iguale a aparência.** Texto corrido, sem negrito, títulos ou listas, com tamanho parecido. IAs
    que avaliam textos dão nota melhor ao mais enfeitado.

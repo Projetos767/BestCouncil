@@ -38,8 +38,10 @@ O que houve: <...>. O que mudar: <regra e arquivo>.
 
 ## `/conselho resultado: <o que aconteceu>`
 
-1. Ache a nota da decisão. Se houver mais de uma possível, pergunte qual.
-2. Compare o que aconteceu com cada previsão e grave o resultado.
+1. Ache a nota da decisão. Se houver mais de uma possível, pergunte qual. Sem nota, peça ao dono a
+   decisão, a data e o que ele lembrar da recomendação e dos alertas. Não complete o que faltar.
+2. Compare o que aconteceu com cada previsão e grave o resultado. Sem o claude-mem, mostre-o no modelo
+   acima, para o dono guardar onde quiser.
 3. Separe sorte de acerto: uma decisão boa pode terminar mal, e uma ruim pode dar certo. Pergunte se,
    com o que se sabia no dia, a escolha era razoável.
 4. Se surgiu uma lição que serve a qualquer projeto, siga "Aprender" no [SKILL.md](../SKILL.md).

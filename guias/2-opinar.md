@@ -27,6 +27,8 @@ Recomendação: uma opção, em uma frase.
 Três motivos mais fortes: cada um marcado como fato conferido (com arquivo ou link) ou palpite.
 O que só este olhar vê: um fato ou risco que os outros provavelmente vão deixar passar.
 O que precisei supor: cada dado do projeto que faltou.
+O que vi fora do resumo: chegaram a você mensagens do dono da decisão? Responda sim ou não, sem
+repeti-las. A preferência que elas mostram não conta.
 O que me faria mudar de ideia.
 
 Não diga qual é o seu olhar.

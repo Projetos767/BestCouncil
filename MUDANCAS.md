@@ -1,5 +1,19 @@
 # Mudanças
 
+## 2.1 — 2026-12-31
+
+O conselho avaliou a própria skill e achou cinco promessas que ela não cumpria.
+
+- A skill só muda os próprios arquivos, faz commit ou envia com um sim do dono, dado na hora. Para quem
+  só instalou, ela não muda nada e sugere abrir uma Issue.
+- Os agentes podem receber mensagens do dono fora do resumo. Agora eles dizem se viram alguma e deixam
+  a preferência de lado, e o README avisa.
+- O comando de atualizar ganhou uma versão para o PowerShell, e o do sorteio funciona com qualquer
+  pasta aberta.
+- O tipo dos agentes é fixo, e o README explica que "só opina" é um pedido, não uma trava.
+- `resultado:` funciona sem nota antiga e sem o claude-mem.
+- Testes novos impedem que os cinco defeitos voltem.
+
 ## 2.0.1 — 2026-12-31
 
 - Licença MIT, a pedido do dono.

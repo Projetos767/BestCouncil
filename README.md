@@ -62,7 +62,7 @@ flowchart TD
   F -- rápido --> J[Recomendação]
   A --> J
   J --> M[(Memória, se houver)]
-  M -. resultado .-> L[A skill melhora]
+  M -. resultado .-> L[Melhoria na skill, com o seu sim]
 ```
 
 O [SKILL.md](SKILL.md) tem o essencial e é curto de propósito, porque é lido inteiro a cada uso. O
@@ -80,7 +80,11 @@ resto só é aberto quando precisa:
 ## Bom saber
 
 - **Só roda quando você chama.** O Claude não consegue iniciar o conselho sozinho.
-- **Só opina.** Os agentes não mudam arquivos, não publicam e não compram nada.
+- **Só opina.** Os agentes recebem a ordem de não mudar arquivos, não publicar e não comprar nada. É
+  um pedido, não uma trava: eles têm ferramentas para isso. Leia os pedidos de permissão.
+- **Os agentes podem ver mais que o resumo.** Eles recebem as instruções do projeto aberto
+  (`CLAUDE.md`) e, como já aconteceu, mensagens suas. A skill pede que ignorem a sua preferência, mas
+  não garante que ela não pese.
 - **Gasta mais do limite** que uma pergunta normal: são quatro agentes, com duas rodadas cada.
 - **Os quatro são o mesmo Claude.** Se todos concordarem, isso não prova que a decisão está certa.
 - **Não promete acertar mais.** Os estudos sobre conselhos de IA se dividem. O ganho mais provável é
@@ -89,12 +93,22 @@ resto só é aberto quando precisa:
 
 ## Atualizar
 
+Windows (PowerShell):
+
+```powershell
+git -C "$HOME\.claude\skills\conselho" pull
+```
+
+Mac ou Linux:
+
 ```bash
 git -C ~/.claude/skills/conselho pull
 ```
 
-A skill melhora com o uso. O que ela aprendeu fica no fim do [SKILL.md](SKILL.md), em
-"Aprendizados", e o histórico em [MUDANCAS.md](MUDANCAS.md).
+A skill melhora com o uso, mas só muda os próprios arquivos com o seu sim. Se você só instalou, ela não
+muda nada: conte o caso nas [Issues](https://github.com/Projetos767/BestCouncil/issues). O que ela
+aprendeu fica no fim do [SKILL.md](SKILL.md), em "Aprendizados", e o histórico em
+[MUDANCAS.md](MUDANCAS.md).
 
 Com o [claude-mem](https://github.com/thedotmack/claude-mem) instalado (opcional), ela também guarda
 cada decisão e como terminou, para comparar o que os agentes previram com o que aconteceu. Essas
