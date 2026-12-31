@@ -1,5 +1,9 @@
 # Mudanças
 
+## 2.0.1 — 2026-12-31
+
+- Licença MIT, a pedido do dono.
+
 ## 2.0 — 2026-12-31
 
 Pesquisa pedida pelo dono sobre as dores de quem usa conselhos de IA. As fontes estão em

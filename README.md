@@ -102,6 +102,11 @@ notas ficam no seu claude-mem, não neste repositório.
 
 Quer contar uma dor ou sugerir algo? Veja [como contribuir](CONTRIBUIR.md).
 
+## Licença
+
+[MIT](LICENSE): pode usar, mudar e compartilhar, até em projeto pago, desde que mantenha o aviso de
+autoria e a licença. Vem sem garantia.
+
 ## Créditos
 
 A ideia vem do [llm-council](https://github.com/karpathy/llm-council), de Andrej Karpathy, que usa
