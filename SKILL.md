@@ -71,6 +71,7 @@ Peça a cada um, em até 300 palavras e neste formato:
 - **Três motivos mais fortes** (para o Crítico, os três piores cenários, cada um com a chance de
   acontecer, o estrago e o primeiro sinal de que começou). Marque cada um como **fato conferido**,
   com arquivo ou link, ou **palpite**. Não invente números, leis nem casos.
+  Para lei, norma ou regra de loja, confira se a versão citada ainda é a que vale.
 - **O que me faria mudar de ideia.**
 
 Peça também que não digam qual é o próprio olhar no texto.
@@ -81,6 +82,7 @@ Mande as quatro mensagens de avaliação **na mesma mensagem**, com `SendMessage
 têm o contexto. Cada um recebe **só as respostas dos outros três**, como Resposta A, B e C:
 
 - em ordem sorteada de verdade (use um comando de sorteio, se houver) e diferente para cada um;
+- com os links e arquivos citados, para quem avalia poder conferir;
 - no mesmo formato, sem o que entregue o autor. Neutralize o tom, principalmente o do Crítico, sem
   enfraquecer o argumento.
 
@@ -162,3 +164,5 @@ Como atualizar:
 - 2026-12-31: os olhares se adaptam ao projeto, a pedido do dono, para o conselho servir a qualquer um.
 - 2026-12-31: o claude-mem guarda decisões, resultados e lições, a pedido do dono, para a skill poder
   comparar o previsto com o que aconteceu.
+- 2026-12-31: normas pedem a versão em vigor e as respostas avaliadas levam os links, porque uma
+  orientação citada tinha acabado de ser substituída e quem avaliou não pôde conferi-la.
